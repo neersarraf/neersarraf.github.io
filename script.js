@@ -23,7 +23,7 @@ filterButtons.forEach((btn) => {
 const copyEmailBtn = document.getElementById('copyEmailBtn');
 if (copyEmailBtn) {
   copyEmailBtn.addEventListener('click', async () => {
-    const email = copyEmailBtn.dataset.email || 'sarrafroney2@gmail.com';
+    const email = copyEmailBtn.dataset.email || 'niranjansarraf79@gmail.com';
     try {
       await navigator.clipboard.writeText(email);
       const original = copyEmailBtn.textContent;
@@ -49,7 +49,7 @@ if (inquiryForm) {
     const body = encodeURIComponent(
       `Hi Niranjan,\n\nName: ${name}\nProject Type: ${type}\n\nProject Brief:\n${details}\n\nLooking forward to discussing timeline & quote.`
     );
-    window.location.href = `mailto:sarrafroney2@gmail.com?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:niranjansarraf79@gmail.com?subject=${subject}&body=${body}`;
   });
 }
 
