@@ -3,18 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Niranjan Sarraf — Cloud Web, Mobile &amp; ERP Solutions Builder</title>
-  <meta name="description" content="Senior IT Support Officer & AI-Assisted Full-Stack Product Builder specializing in Custom Accounting ERPs, Cooperative FinTech Systems, Multi-Vendor E-Commerce, and Android/Flutter Apps for global remote clients." />
-  <meta property="og:title" content="Niranjan Sarraf — Cloud Web, Mobile & ERP Solutions" />
-  <meta property="og:description" content="Building practical cloud-based Accounting ERPs, Multi-Vendor Marketplaces, and Android/Flutter Apps with 5+ years of real-world financial software domain experience." />
-  <meta property="og:image" content="assets/og-banner.png" />
+  <title>Niranjan Sarraf — Custom ERP, Cloud Web &amp; Mobile Product Builder</title>
+  <meta name="description" content="Hire Niranjan Sarraf for Custom Accounting & Inventory ERPs, Multi-Vendor E-Commerce Marketplaces, Microfinance/Cooperative SaaS, and Flutter/Kotlin Android Apps. 5+ years financial software experience. Global remote delivery." />
+  <meta property="og:title" content="Niranjan Sarraf — Custom ERP, Cloud Web & Mobile Solutions" />
+  <meta property="og:description" content="5+ years financial software domain expertise + rapid cloud & mobile delivery. Estimate your project timeline & budget instantly." />
+  <meta property="og:image" content="https://neersarraf.github.io/assets/og-banner.png" />
   <meta property="og:type" content="website" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <div class="bg-grid" aria-hidden="true"></div>
   <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
   <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
 
@@ -22,110 +23,238 @@
   <header class="navbar">
     <div class="container nav-inner">
       <a href="#top" class="brand">
-        <span class="brand-mark">NS</span>
-        <span class="brand-text">Niranjan <span>Sarraf</span></span>
+        <img src="assets/niranjan-photo.jpg" alt="Niranjan Sarraf" class="brand-avatar" />
+        <div class="brand-meta">
+          <span class="brand-text">Niranjan <span>Sarraf</span></span>
+          <span class="brand-sub">Cloud Web, Mobile &amp; ERP Builder</span>
+        </div>
       </a>
+
       <nav class="nav-links" aria-label="Primary navigation">
-        <a href="#projects">Projects</a>
-        <a href="#services">Services</a>
-        <a href="#experience">Experience</a>
+        <a href="#solutions">Solutions</a>
+        <a href="#projects">Live Work</a>
+        <a href="#estimator">Cost Estimator</a>
+        <a href="#process">How I Work</a>
+        <a href="#faq">FAQ</a>
+        <a href="assets/Niranjan_Sarraf_CV.pdf" target="_blank" rel="noopener noreferrer" class="nav-cv">CV (PDF) ↓</a>
         <a href="#contact" class="nav-cta">Start a Project</a>
       </nav>
+
+      <button type="button" id="mobileMenuBtn" class="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div id="mobileNav" class="mobile-nav" aria-hidden="true">
+      <a href="#solutions">Solutions for Your Business</a>
+      <a href="#projects">Live Projects &amp; Case Studies</a>
+      <a href="#estimator">Instant Cost &amp; Timeline Estimator</a>
+      <a href="#process">Zero-Risk Process</a>
+      <a href="#faq">Client FAQ</a>
+      <a href="assets/Niranjan_Sarraf_CV.pdf" target="_blank" rel="noopener noreferrer">Download 1-Page CV (PDF)</a>
+      <a href="#contact" class="btn btn-primary full-width">Start a Project</a>
     </div>
   </header>
 
-  <!-- Hero Section -->
   <main id="top">
+    <!-- Hero Section -->
     <section class="hero">
       <div class="container hero-grid">
-        <div class="hero-copy">
-          <div class="availability-pill">
-            <span class="status-dot"></span>
-            Available for Global Remote Projects &amp; Technical Consulting
+        <div class="hero-copy reveal">
+          <div class="trust-top-row">
+            <div class="availability-pill">
+              <span class="status-dot"></span>
+              Available for Global Remote Projects
+            </div>
+            <div class="tz-pill" id="liveTimezonePill" title="Flexible overlap with UK, Europe, UAE, Asia, Australia & US East mornings">
+              🕒 Nepal: <strong id="nepalTime">--:--</strong> (UTC+5:45)
+            </div>
           </div>
+
           <h1>
-            I Build Practical <span>Cloud Web, Mobile &amp; ERP</span> Software for Real Businesses.
+            Turn Complex Business Workflows Into <span>Fast, Cloud-Ready Software</span>—In Weeks, Not Years.
           </h1>
+
           <p class="hero-lead">
-            Combining <strong>5+ years of real-world Cooperative &amp; Accounting software domain experience</strong> with modern AI-assisted full-stack engineering to ship fast, reliable <strong>Accounting ERPs, Multi-Vendor Marketplaces, and Android/Flutter Apps</strong>.
+            I combine <strong>5+ years of real-world Accounting, Cooperative &amp; Loan software experience</strong> with modern AI-assisted full-stack engineering to build <strong>Custom ERPs, Multi-Vendor Marketplaces, and Android/Flutter Apps</strong> that work reliably from Day 1.
           </p>
+
           <div class="hero-actions">
-            <a href="#contact" class="btn btn-primary">Discuss Your Project</a>
-            <a href="#projects" class="btn btn-secondary">Explore Live Work</a>
-            <a href="https://www.linkedin.com/in/niranjan-sarraf/" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">LinkedIn Profile ↗</a>
+            <a href="#estimator" class="btn btn-primary btn-lg">Get Instant Project Estimate →</a>
+            <a href="#projects" class="btn btn-secondary btn-lg">Explore 4 Live Systems</a>
+            <a href="assets/Niranjan_Sarraf_CV.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-lg">Download CV ↓</a>
           </div>
-          <div class="hero-stats">
-            <div class="stat">
-              <div class="stat-val">5+ Yrs</div>
-              <div class="stat-label">FinTech &amp; ERP Support</div>
+
+          <div class="hero-proof-strip">
+            <div class="proof-badge">
+              <span class="proof-icon">⚡</span>
+              <div>
+                <strong>12-Hour Response</strong>
+                <span>Clear plan &amp; quote fast</span>
+              </div>
             </div>
-            <div class="stat">
-              <div class="stat-val">4</div>
-              <div class="stat-label">Production Systems</div>
+            <div class="proof-badge">
+              <span class="proof-icon">🛡️</span>
+              <div>
+                <strong>Milestone Escrow</strong>
+                <span>Upwork / 40-40-20 safe</span>
+              </div>
             </div>
-            <div class="stat">
-              <div class="stat-val">Cloud + OTA</div>
-              <div class="stat-label">Auto-Updating Stack</div>
-            </div>
-            <div class="stat">
-              <div class="stat-val">Global</div>
-              <div class="stat-label">Remote Delivery</div>
+            <div class="proof-badge">
+              <span class="proof-icon">🔑</span>
+              <div>
+                <strong>100% Code Ownership</strong>
+                <span>Cloud + OTA auto-updates</span>
+              </div>
             </div>
           </div>
         </div>
 
-        <div class="hero-visual">
+        <!-- Executive Hero Visual + Profile Identity Card -->
+        <div class="hero-visual reveal">
           <div class="preview-frame">
             <div class="preview-bar">
-              <span class="dot red"></span>
-              <span class="dot amber"></span>
-              <span class="dot green"></span>
-              <span class="preview-title">AccountingSoft — Executive Financial Overview</span>
+              <div class="win-dots">
+                <span class="dot red"></span>
+                <span class="dot amber"></span>
+                <span class="dot green"></span>
+              </div>
+              <span class="preview-title" id="heroPreviewLabel">AccountingSoft — Enterprise Dashboard UI</span>
+              <div class="hero-switch-pills">
+                <button type="button" class="mini-tab active" data-img="assets/accountingsoft-dashboard.png" data-label="AccountingSoft — Enterprise Dashboard UI">ERP UI</button>
+                <button type="button" class="mini-tab" data-img="assets/madhuram-showcase.png" data-label="MadhuRam — Cloud Cooperative & Samuha SaaS">FinTech</button>
+                <button type="button" class="mini-tab" data-img="assets/5millionstores-showcase.png" data-label="5Million Stores — 4-Portal Marketplace + Flutter">Marketplace</button>
+              </div>
             </div>
-            <img
-              src="assets/accountingsoft-dashboard.png"
-              alt="AccountingSoft Enterprise Dashboard UI built by Niranjan Sarraf"
-              class="hero-img clickable-preview"
-              data-full="assets/accountingsoft-dashboard.png"
-              data-caption="AccountingSoft (Ledger AI Enterprise) — Midnight Glass Executive Dashboard"
-            />
+            <div class="hero-img-wrap">
+              <img
+                id="heroMainImg"
+                src="assets/accountingsoft-dashboard.png"
+                alt="AccountingSoft Enterprise Dashboard UI built by Niranjan Sarraf"
+                class="hero-img clickable-preview"
+                data-full="assets/accountingsoft-dashboard.png"
+                data-caption="AccountingSoft (Ledger AI Enterprise) — Midnight Glass Executive Dashboard"
+              />
+            </div>
             <div class="preview-footer">
-              <span>React 19 · TypeScript · Node.js · SQL Server · Gemini AI</span>
-              <button type="button" class="link-btn clickable-preview" data-full="assets/accountingsoft-dashboard.png" data-caption="AccountingSoft (Ledger AI Enterprise) — Executive Dashboard">Zoom UI ⤢</button>
+              <div class="creator-mini">
+                <img src="assets/niranjan-photo.jpg" alt="Niranjan Sarraf headshot" />
+                <div>
+                  <strong>Niranjan Sarraf</strong>
+                  <span>Senior IT Support Officer &amp; Full-Stack Builder · 5+ Yrs</span>
+                </div>
+              </div>
+              <div class="social-mini">
+                <a href="https://www.upwork.com/freelancers/~01403cd2a54c351132" target="_blank" rel="noopener noreferrer" class="chip-link upwork">Upwork ↗</a>
+                <a href="https://www.linkedin.com/in/niranjan-sarraf/" target="_blank" rel="noopener noreferrer" class="chip-link linkedin">LinkedIn ↗</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-kpi-row">
+            <div class="kpi-card">
+              <div class="kpi-num">5+ Yrs</div>
+              <div class="kpi-lbl">Real FinTech &amp; ERP Ops</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-num">4</div>
+              <div class="kpi-lbl">Shipped Cloud Systems</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-num">5–7 Days</div>
+              <div class="kpi-lbl">First Clickable Prototype</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-num">Global</div>
+              <div class="kpi-lbl">US · UK · EU · UAE · AU</div>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Tech Stack Strip -->
-    <section class="stack-strip" aria-label="Core Technologies">
-      <div class="container stack-inner">
-        <span class="stack-label">CORE STACK</span>
-        <div class="stack-pills">
-          <span>React 19</span>
-          <span>TypeScript</span>
-          <span>Node.js &amp; Express</span>
-          <span>NestJS &amp; Prisma</span>
-          <span>Flutter</span>
-          <span>Kotlin &amp; Compose</span>
-          <span>Microsoft SQL Server</span>
-          <span>Cloudflare Workers &amp; D1</span>
-          <span>Socket.IO</span>
-          <span>GitHub Actions OTA</span>
-          <span>Generative AI</span>
+    <!-- Interactive "What Do You Need Built?" Problem-to-Solution Matcher -->
+    <section id="solutions" class="section section-alt">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="section-kicker">TAILORED TO YOUR EXACT GOAL</span>
+            <h2>Pick Your Business Goal — See How I Solve It</h2>
+            <p class="section-sub">Click the scenario closest to what you need right now. Instead of starting from zero, you benefit from proven production patterns I have already shipped.</p>
+          </div>
+        </div>
+
+        <div class="solution-shell reveal">
+          <div class="solution-tabs" role="tablist" aria-label="Business solutions">
+            <button type="button" class="sol-tab active" data-sol="erp">
+              <span class="sol-ico">📊</span>
+              <div>
+                <strong>Replace Excel / Custom Accounting &amp; Inventory ERP</strong>
+                <span>Ledgers, POS, FIFO stock, BOM, approvals &amp; reports</span>
+              </div>
+            </button>
+            <button type="button" class="sol-tab" data-sol="marketplace">
+              <span class="sol-ico">🛒</span>
+              <div>
+                <strong>Launch a Multi-Vendor Marketplace or Delivery App</strong>
+                <span>Buyer, Seller, Delivery Rider &amp; Admin + Flutter App</span>
+              </div>
+            </button>
+            <button type="button" class="sol-tab" data-sol="microfinance">
+              <span class="sol-ico">🏦</span>
+              <div>
+                <strong>Modernize a Cooperative, SACCO or Lending Group</strong>
+                <span>Multi-tenant cloud SaaS, EMI, PAR, Credit Scoring &amp; Android</span>
+              </div>
+            </button>
+            <button type="button" class="sol-tab" data-sol="mvp">
+              <span class="sol-ico">🚀</span>
+              <div>
+                <strong>Ship a Fast Startup Web + Mobile MVP</strong>
+                <span>Clickable prototype in 5–7 days, full launch in 2–4 weeks</span>
+              </div>
+            </button>
+          </div>
+
+          <div class="solution-panel" id="solutionPanel">
+            <div class="sol-panel-top">
+              <span class="sol-match-badge" id="solBadge">PROVEN PROOF: ACCOUNTINGSOFT + BYAPARKHATA</span>
+              <span class="sol-timeline" id="solTimeline">Typical Delivery: 2 – 4 Weeks</span>
+            </div>
+            <h3 id="solTitle">Turn Slow Spreadsheets Into a Real-Time Cloud Accounting &amp; Inventory System</h3>
+            <p id="solDesc">
+              With 5+ years supporting real financial institutions and building my own full-stack double-entry ERP, I don't need you to teach me debits, credits, fiscal closings, or stock valuation—I architect accurate business software right away.
+            </p>
+            <div class="sol-grid">
+              <div>
+                <h4>What You Get Included</h4>
+                <ul class="check-list" id="solDeliverables">
+                  <li>Double-entry Chart of Accounts, Vouchers &amp; Approval Queues</li>
+                  <li>Inventory batches, FIFO/Weighted Average valuation, POS &amp; BOM</li>
+                  <li>Real-time P&amp;L, Balance Sheet, Trial Balance &amp; Excel/PDF exports</li>
+                  <li>Custom currency, tax/VAT rules, role permissions &amp; AI insights</li>
+                </ul>
+              </div>
+              <div class="sol-preview-card">
+                <img id="solImg" src="assets/accountingsoft-dashboard.png" alt="Solution proof preview" class="clickable-preview" data-full="assets/accountingsoft-dashboard.png" data-caption="AccountingSoft — Real Production UI" />
+                <div class="sol-preview-actions">
+                  <button type="button" class="btn btn-primary full-width" id="solQuoteBtn" data-preset="erp">Estimate Cost for This Project →</button>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Projects Showcase -->
+    <!-- Featured Projects Showcase with Interactive Case Study Modal -->
     <section id="projects" class="section">
       <div class="container">
-        <div class="section-head">
+        <div class="section-head reveal">
           <div>
-            <span class="section-kicker">SHIPPED &amp; ACTIVE SYSTEMS</span>
-            <h2>Featured Software Projects</h2>
-            <p class="section-sub">Real, cloud-first products built from ground-level operational experience—complete with automated updates, mobile apps, and production databases.</p>
+            <span class="section-kicker">SHIPPED PRODUCTION SYSTEMS</span>
+            <h2>Live Work &amp; Deep-Dive Case Studies</h2>
+            <p class="section-sub">Click any project to inspect its architecture, real UI screens, and live cloud deployments.</p>
           </div>
           <div class="filter-tabs" role="tablist" aria-label="Filter projects">
             <button type="button" class="filter-btn active" data-filter="all">All (4)</button>
@@ -137,54 +266,42 @@
 
         <div class="projects-grid">
           <!-- Project 1: MadhuRam -->
-          <article class="project-card" data-category="erp mobile">
+          <article class="project-card reveal" data-category="erp mobile">
             <div class="project-media">
-              <img
-                src="assets/madhuram-showcase.png"
-                alt="MadhuRam Financial ERP overview card"
-                class="clickable-preview"
-                data-full="assets/madhuram-showcase.png"
-                data-caption="MadhuRam Financial ERP — Multi-Tenant SaaS & Android Platform"
-              />
+              <img src="assets/madhuram-showcase.png" alt="MadhuRam Financial ERP" class="clickable-preview" data-full="assets/madhuram-showcase.png" data-caption="MadhuRam Financial ERP — Cloud SaaS & Native Android" />
               <span class="status-tag live">Live on Cloud</span>
             </div>
             <div class="project-body">
-              <div class="project-meta">Multi-Tenant SaaS · Android + Web PWA</div>
-              <h3>MadhuRam — Saving Group (Samuha) &amp; Cooperative ERP</h3>
+              <div class="project-meta">Multi-Tenant SaaS · Native Android + Web PWA</div>
+              <h3>MadhuRam — Saving Group &amp; Cooperative Financial ERP</h3>
               <p>
-                Cloud-hosted financial platform built for 20–30+ member saving-credit groups and cooperative institutions. Handles pooled savings, loans, interest/EMI engines, Member Credit Scoring (300–900), PAR &amp; Loan Loss Provisioning, COPOMIS &amp; IRD e-TDS reports, 80mm POS printing, bilingual EN/NP UI, and GitHub Actions OTA Android auto-updates.
+                Cloud-hosted multi-tenant platform built for community saving-credit groups (20–30+ members) and cooperative institutions. Automates pooled savings, EMI/interest engines, Member Credit Scoring (300–900), PAR &amp; Loan Loss Provisioning, BRS, 80mm POS receipts, bilingual UI, and GitHub Actions OTA app auto-updates.
               </p>
               <div class="tags">
                 <span>Kotlin</span>
                 <span>Jetpack Compose</span>
                 <span>Cloudflare Workers</span>
-                <span>D1 / MSSQL</span>
-                <span>Room DB</span>
+                <span>D1 / SQL Server</span>
+                <span>OTA Auto-Updates</span>
               </div>
               <div class="project-actions">
-                <a href="https://madhuram-api.madhuram.workers.dev" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">Open Live Cloud App ↗</a>
-                <button type="button" class="btn btn-sm btn-ghost clickable-preview" data-full="assets/madhuram-showcase.png" data-caption="MadhuRam Financial ERP — Architecture & Modules">View Details</button>
+                <a href="https://madhuram-api.madhuram.workers.dev" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">Open Live App ↗</a>
+                <button type="button" class="btn btn-sm btn-secondary open-case-btn" data-case="madhuram">Architecture &amp; Details</button>
               </div>
             </div>
           </article>
 
           <!-- Project 2: 5Million Stores -->
-          <article class="project-card" data-category="commerce mobile">
+          <article class="project-card reveal" data-category="commerce mobile">
             <div class="project-media">
-              <img
-                src="assets/5millionstores-showcase.png"
-                alt="5Million Stores Multi-Vendor Marketplace showcase"
-                class="clickable-preview"
-                data-full="assets/5millionstores-showcase.png"
-                data-caption="5Million Stores — Multi-Vendor E-Commerce & Flutter Delivery Platform"
-              />
+              <img src="assets/5millionstores-showcase.png" alt="5Million Stores Multi-Vendor Marketplace" class="clickable-preview" data-full="assets/5millionstores-showcase.png" data-caption="5Million Stores — Multi-Vendor E-Commerce & Flutter Delivery Platform" />
               <span class="status-tag live">Live Marketplace</span>
             </div>
             <div class="project-body">
               <div class="project-meta">Multi-Vendor E-Commerce · Web + Flutter Android</div>
               <h3>5Million Stores — E-Commerce &amp; Delivery Platform</h3>
               <p>
-                Full-stack local marketplace featuring 4 dedicated portals (Customer, Seller/Merchant, Delivery Rider, Super Admin), Group Cart, real-time Socket.IO chat, Leaflet live delivery maps, KYC verification, Cloudflare Tunnel hosting, and a release-signed Flutter Android app with resilient multi-engine HTTP/2 failover and live OTA update alerts.
+                Complete 4-portal online shopping &amp; local delivery marketplace (Customer, Seller/Merchant, Delivery Rider, Super Admin) with Group Cart, real-time Socket.IO chat, Leaflet live route maps, Merchant KYC, automated SQL Server backups, and a release-signed Flutter Android app with resilient HTTP/2 failover &amp; OTA alerts.
               </p>
               <div class="tags">
                 <span>React 19</span>
@@ -195,29 +312,23 @@
                 <span>Cloudflare Tunnel</span>
               </div>
               <div class="project-actions">
-                <a href="https://5millionstores.com" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">Visit 5millionstores.com ↗</a>
-                <button type="button" class="btn btn-sm btn-ghost clickable-preview" data-full="assets/5millionstores-showcase.png" data-caption="5Million Stores — Architecture & Role Portals">View Details</button>
+                <a href="https://5millionstores.com" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">Visit Live Site ↗</a>
+                <button type="button" class="btn btn-sm btn-secondary open-case-btn" data-case="fiveMillion">Architecture &amp; Details</button>
               </div>
             </div>
           </article>
 
           <!-- Project 3: AccountingSoft -->
-          <article class="project-card" data-category="erp">
+          <article class="project-card reveal" data-category="erp">
             <div class="project-media">
-              <img
-                src="assets/accountingsoft-journal.png"
-                alt="AccountingSoft Journal Voucher screen"
-                class="clickable-preview"
-                data-full="assets/accountingsoft-journal.png"
-                data-caption="AccountingSoft — Double-Entry Journal Voucher Engine"
-              />
-              <span class="status-tag progress">Active Development</span>
+              <img src="assets/accountingsoft-dashboard.png" alt="AccountingSoft Enterprise Dashboard UI" class="clickable-preview" data-full="assets/accountingsoft-dashboard.png" data-caption="AccountingSoft — Executive Financial Overview UI" />
+              <span class="status-tag progress">Active ERP Build</span>
             </div>
             <div class="project-body">
-              <div class="project-meta">Enterprise Accounting &amp; Inventory ERP · AI-Powered</div>
+              <div class="project-meta">Enterprise Accounting, POS &amp; Inventory ERP · AI-Powered</div>
               <h3>AccountingSoft (Ledger AI Enterprise)</h3>
               <p>
-                Full-stack double-entry accounting &amp; inventory ERP with hierarchical Chart of Accounts, strict voucher validation, Voucher Approval Queue, Bank Auto-Reconciliation, PDC Vault, FIFO/Weighted Average stock valuation, Retail POS, Manufacturing BOM, Fixed Assets, custom Report &amp; Dashboard Designers, and a built-in Google Gemini AI Financial Analyst.
+                Full-stack double-entry accounting &amp; inventory ERP featuring hierarchical Chart of Accounts, strict voucher validation, Voucher Approval Queue, Bank Auto-Reconciliation, PDC Vault, FIFO/Weighted Average valuation, Manufacturing BOM, Retail POS, Fixed Assets, Payroll, Custom Report Designers, and Google Gemini AI Financial Analyst.
               </p>
               <div class="tags">
                 <span>React 19</span>
@@ -228,43 +339,34 @@
                 <span>Gemini AI</span>
               </div>
               <div class="project-actions">
-                <button type="button" class="btn btn-sm btn-primary clickable-preview" data-full="assets/accountingsoft-dashboard.png" data-caption="AccountingSoft — Executive Financial Dashboard">View Dashboard UI</button>
-                <button type="button" class="btn btn-sm btn-ghost clickable-preview" data-full="assets/accountingsoft-journal.png" data-caption="AccountingSoft — Double-Entry Journal Voucher">View Voucher UI</button>
+                <button type="button" class="btn btn-sm btn-primary open-case-btn" data-case="accounting">Explore UI Screens (2) →</button>
+                <button type="button" class="btn btn-sm btn-ghost clickable-preview" data-full="assets/accountingsoft-journal.png" data-caption="AccountingSoft — Double-Entry Journal Voucher Screen">Journal UI ⤢</button>
               </div>
             </div>
           </article>
 
           <!-- Project 4: ByaparKhata -->
-          <article class="project-card" data-category="erp commerce">
-            <div class="project-media byapar-banner">
-              <div class="byapar-inner">
-                <span class="byapar-pill">CLOUD RETAIL &amp; WHOLESALE KHATA</span>
-                <h4>Byapar<span>Khata</span></h4>
-                <p>Zero-friction cloud billing, party credit (udhar) ledger, and stock visibility for general stores &amp; wholesalers.</p>
-                <div class="byapar-features">
-                  <span>Daily Billing</span>
-                  <span>Credit / Udhar Ledger</span>
-                  <span>Wholesale Stock</span>
-                  <span>Cloud Sync</span>
-                </div>
-              </div>
-              <span class="status-tag progress">In Progress</span>
+          <article class="project-card reveal" data-category="erp commerce">
+            <div class="project-media">
+              <img src="assets/byaparkhata-showcase.png" alt="ByaparKhata Cloud Digital Ledger" class="clickable-preview" data-full="assets/byaparkhata-showcase.png" data-caption="ByaparKhata — Cloud Retail & Wholesale Digital Ledger" />
+              <span class="status-tag progress">Active Cloud Build</span>
             </div>
             <div class="project-body">
               <div class="project-meta">Cloud Business Ledger · Retail &amp; Wholesale SMBs</div>
-              <h3>ByaparKhata — Cloud Digital Ledger for Shops &amp; Wholesalers</h3>
+              <h3>ByaparKhata — Digital Ledger &amp; Stock App for Shops</h3>
               <p>
-                Lightweight, cloud-first business ledger and inventory management app designed specifically for general stores, kirana shops, and wholesale traders. Eliminates paper registers and manual local backups with instant balance tracking, customer/supplier credit ledgers, and automatic cloud updates from any device.
+                Zero-friction, cloud-first business ledger (<em>Khata</em>) and inventory app built for general stores, kirana shops, and wholesale traders. Eliminates paper books and manual local backups with fast daily billing, customer/supplier credit tracking, real-time stock snapshots, and automatic cloud updates.
               </p>
               <div class="tags">
                 <span>Cloud Native</span>
-                <span>Business Accounting</span>
+                <span>Digital Khata</span>
                 <span>Retail &amp; Wholesale</span>
                 <span>Auto-Updating</span>
-                <span>Rapid Prototyping</span>
+                <span>Rapid MVP</span>
               </div>
               <div class="project-actions">
-                <a href="#contact" class="btn btn-sm btn-primary">Request Live Demo</a>
+                <button type="button" class="btn btn-sm btn-primary open-case-btn" data-case="byapar">Architecture &amp; Details</button>
+                <a href="#contact" class="btn btn-sm btn-ghost">Request Live Demo</a>
               </div>
             </div>
           </article>
@@ -272,92 +374,150 @@
       </div>
     </section>
 
-    <!-- Services Section (Client-Focused) -->
-    <section id="services" class="section section-alt">
+    <!-- Interactive Instant Project Cost & Timeline Estimator -->
+    <section id="estimator" class="section section-alt">
       <div class="container">
-        <div class="section-head">
+        <div class="section-head reveal">
           <div>
-            <span class="section-kicker">HOW I HELP GLOBAL CLIENTS</span>
-            <h2>Services &amp; Engagement Models</h2>
-            <p class="section-sub">Fast, transparent execution for international founders, agencies, and SMBs—from rapid MVPs to production business systems.</p>
+            <span class="section-kicker">TRANSPARENT SCOPE &amp; BUDGET</span>
+            <h2>Instant Project Cost &amp; Timeline Estimator</h2>
+            <p class="section-sub">Configure what your business needs below to get a realistic USD ballpark, timeline, and milestone plan—then send it straight to me with one click.</p>
           </div>
         </div>
 
-        <div class="services-grid">
-          <div class="service-card">
-            <div class="service-icon">📊</div>
-            <h3>Custom Accounting, Inventory &amp; ERP Tools</h3>
-            <p>Replace messy spreadsheets with tailored web/cloud dashboards, double-entry ledgers, invoicing, POS, stock tracking, and automated financial reports.</p>
-            <ul class="service-list">
-              <li>Chart of Accounts, vouchers &amp; custom reports</li>
-              <li>Role-based portals &amp; SQL Server / cloud DBs</li>
-              <li>Excel/PDF exports &amp; AI financial insights</li>
-            </ul>
-            <div class="service-tier">Typical MVP: 2–4 Weeks · Fixed or Milestone</div>
+        <div class="estimator-grid reveal">
+          <div class="estimator-controls">
+            <div class="est-group">
+              <label class="est-label">1. What are we building?</label>
+              <div class="est-options" id="estTypeGroup">
+                <button type="button" class="est-chip active" data-val="erp" data-cost="900" data-weeks="3" data-name="Custom Accounting / Inventory ERP">📊 Accounting / Inventory ERP</button>
+                <button type="button" class="est-chip" data-val="marketplace" data-cost="1300" data-weeks="4" data-name="Multi-Vendor Marketplace / Delivery">🛒 Multi-Vendor Marketplace</button>
+                <button type="button" class="est-chip" data-val="microfinance" data-cost="1100" data-weeks="3.5" data-name="Microfinance / Saving Group SaaS">🏦 Microfinance / Cooperative App</button>
+                <button type="button" class="est-chip" data-val="mvp" data-cost="550" data-weeks="2" data-name="Custom Startup Web/App MVP">🚀 Startup MVP / Custom Web App</button>
+                <button type="button" class="est-chip" data-val="consulting" data-cost="350" data-weeks="1" data-name="SQL Server / IT Consulting & Fixes">🛠️ IT / SQL Consulting</button>
+              </div>
+            </div>
+
+            <div class="est-group">
+              <label class="est-label">2. Target Platform</label>
+              <div class="est-options" id="estPlatformGroup">
+                <button type="button" class="est-chip active" data-cost="0" data-weeks="0" data-name="Cloud Web App (Desktop + Mobile Responsive)">🌐 Responsive Web App</button>
+                <button type="button" class="est-chip" data-cost="500" data-weeks="1.5" data-name="Web App + Flutter/Android Mobile App">📱 Web + Android / Flutter App</button>
+                <button type="button" class="est-chip" data-cost="350" data-weeks="1" data-name="Standalone Flutter / Kotlin Mobile App">🤖 Mobile App + Cloud API</button>
+              </div>
+            </div>
+
+            <div class="est-group">
+              <label class="est-label">3. Optional Modules (Select any you need)</label>
+              <div class="est-options multi" id="estAddonsGroup">
+                <button type="button" class="est-chip addon active" data-cost="200" data-weeks="0.5" data-name="Multi-Role Dashboards & Auth">👥 Role-Based Portals &amp; RBAC</button>
+                <button type="button" class="est-chip addon" data-cost="250" data-weeks="0.5" data-name="Double-Entry Reports & Excel/PDF Export">📈 Financial Reports &amp; Exports</button>
+                <button type="button" class="est-chip addon" data-cost="300" data-weeks="0.8" data-name="Real-Time Chat & Live Maps">📍 Real-Time Chat &amp; Maps</button>
+                <button type="button" class="est-chip addon" data-cost="250" data-weeks="0.5" data-name="AI Assistant / Smart Analytics (Gemini)">✨ AI Analyst / Automation</button>
+                <button type="button" class="est-chip addon" data-cost="200" data-weeks="0.5" data-name="POS / Barcode / Thermal Printing">🧾 POS / Thermal Printing</button>
+                <button type="button" class="est-chip addon active" data-cost="150" data-weeks="0.3" data-name="Cloud Deploy + Auto-Update Pipeline">☁️ Cloud Deploy + Auto-Updates</button>
+              </div>
+            </div>
           </div>
 
-          <div class="service-card">
-            <div class="service-icon">🛒</div>
-            <h3>Multi-Vendor Marketplaces &amp; Web Apps</h3>
-            <p>Launch complete SaaS platforms, booking apps, or multi-vendor e-commerce stores with buyer, merchant, rider, and super-admin dashboards.</p>
-            <ul class="service-list">
-              <li>React / TypeScript responsive web apps</li>
-              <li>Real-time chat, maps &amp; payment integrations</li>
-              <li>Cloudflare / cloud hosting &amp; automated backups</li>
-            </ul>
-            <div class="service-tier">Typical MVP: 2–5 Weeks · Fixed or Milestone</div>
-          </div>
+          <!-- Live Result Card -->
+          <div class="estimator-summary">
+            <div class="est-summary-badge">LIVE ESTIMATE SUMMARY</div>
+            <div class="est-price-block">
+              <span class="est-sublabel">Estimated Investment (USD)</span>
+              <div class="est-price" id="estPriceRange">$1,100 – $1,650</div>
+            </div>
+            <div class="est-meta-row">
+              <div>
+                <span>Estimated Timeline</span>
+                <strong id="estTimelineText">3 – 5 Weeks</strong>
+              </div>
+              <div>
+                <span>First Clickable Demo</span>
+                <strong>5 – 7 Days</strong>
+              </div>
+            </div>
 
-          <div class="service-card">
-            <div class="service-icon">📱</div>
-            <h3>Android &amp; Flutter Mobile Apps</h3>
-            <p>Build reliable companion Android &amp; cross-platform Flutter apps with offline-first storage, push/OTA auto-updates, and resilient API sync.</p>
-            <ul class="service-list">
-              <li>Flutter (cross-platform) or Kotlin Jetpack Compose</li>
-              <li>Offline caching + real-time cloud synchronization</li>
-              <li>Release-signed APK / Play AAB + OTA update pipelines</li>
-            </ul>
-            <div class="service-tier">Typical MVP: 2–4 Weeks · Fixed or Milestone</div>
-          </div>
+            <div class="est-milestones">
+              <h4>Recommended Safe Milestone Split</h4>
+              <ul>
+                <li><span>Milestone 1 (40%)</span><strong>DB Architecture + Clickable UI Prototype</strong></li>
+                <li><span>Milestone 2 (40%)</span><strong>Core Workflows, APIs &amp; Staging Testing</strong></li>
+                <li><span>Milestone 3 (20%)</span><strong>Production Cloud Launch + Full Handover</strong></li>
+              </ul>
+            </div>
 
-          <div class="service-card">
-            <div class="service-icon">🛠️</div>
-            <h3>IT Consulting, Support &amp; System Implementation</h3>
-            <p>Remote technical troubleshooting, SQL Server database maintenance, software onboarding, client training, and workflow automation for business teams.</p>
-            <ul class="service-list">
-              <li>5+ years production FinTech/ERP troubleshooting</li>
-              <li>Staff onboarding, manuals &amp; live remote training</li>
-              <li>Database audit, migrations &amp; reliability setup</li>
-            </ul>
-            <div class="service-tier">Hourly / Monthly Retainer · Global Remote</div>
+            <div class="est-actions">
+              <button type="button" id="applyEstimateBtn" class="btn btn-primary full-width">Lock Scope &amp; Send Inquiry →</button>
+              <a id="estWhatsappBtn" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-secondary full-width">Send Estimate via WhatsApp ↗</a>
+            </div>
+            <p class="est-disclaimer">Final fixed quote is confirmed within 12 hours after a quick 15-min scope review. Upwork Escrow supported.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Experience & Credentials -->
-    <section id="experience" class="section">
-      <div class="container exp-grid">
-        <div>
-          <span class="section-kicker">REAL-WORLD DOMAIN FOUNDATION</span>
-          <h2>5+ Years Supporting Mission-Critical Financial Software</h2>
-          <p class="section-sub">
-            Unlike generic developers who guess how accounting or lending works, I have spent over 5 years inside real financial operations—supporting cooperative &amp; accounting software, training teams across cities, and solving production database issues daily.
-          </p>
-          <div class="edu-box">
-            <div class="edu-label">Education &amp; Languages</div>
-            <p><strong>Bachelor of Business Studies (BBS)</strong> — Thakur Ram Multiple Campus (2021–2026)</p>
-            <p class="muted">Fluent in English (Professional), Nepali, Hindi &amp; Bhojpuri · Based in Nepal (UTC+5:45, flexible overlap with Europe, UK, Middle East, Asia &amp; US morning hours).</p>
+    <!-- 4-Step Zero-Risk Delivery Process -->
+    <section id="process" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="section-kicker">ZERO-RISK REMOTE COLLABORATION</span>
+            <h2>How We Go From Idea to Live Software</h2>
+            <p class="section-sub">Clear milestones, frequent live previews, and complete transparency—designed specifically for international remote clients.</p>
           </div>
         </div>
 
-        <div class="timeline">
+        <div class="process-grid">
+          <div class="process-card reveal">
+            <div class="step-num">01</div>
+            <h3>Free 15-Min Discovery</h3>
+            <p>Share your goal or existing workflow. Within 12 hours, you receive a clear written scope, database plan, timeline, and fixed USD quote.</p>
+          </div>
+          <div class="process-card reveal">
+            <div class="step-num">02</div>
+            <h3>Live Prototype in 5–7 Days</h3>
+            <p>No waiting months in the dark. You get a real clickable cloud link in the first week to test layouts and confirm every business rule early.</p>
+          </div>
+          <div class="process-card reveal">
+            <div class="step-num">03</div>
+            <h3>Milestone-Protected Build</h3>
+            <p>Pay only as verified milestones are delivered—via Upwork Escrow / Direct Contracts, Payoneer, or Bank SWIFT—with regular live progress demos.</p>
+          </div>
+          <div class="process-card reveal">
+            <div class="step-num">04</div>
+            <h3>Launch, Training &amp; Handover</h3>
+            <p>Full cloud deployment, OTA auto-update setup, 100% source code ownership, and remote staff training backed by 5+ years of real client onboarding.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Domain Credibility -->
+    <section id="experience" class="section section-alt">
+      <div class="container exp-grid">
+        <div class="reveal">
+          <span class="section-kicker">WHY CLIENTS TRUST MY DOMAIN DEPTH</span>
+          <h2>5+ Years Inside Real Financial &amp; Enterprise Software Operations</h2>
+          <p class="section-sub">
+            Many freelancers write code without understanding how real accounting, inventory, or customer operations break under pressure. I spend every day solving live database, accounting, and client training problems—then channel that insight straight into the software I build for you.
+          </p>
+
+          <div class="edu-box">
+            <div class="edu-label">Verified Credentials &amp; Global Readiness</div>
+            <p><strong>Bachelor of Business Studies (BBS)</strong> — Thakur Ram Multiple Campus (2021–2026)</p>
+            <p><strong>Platforms:</strong> <a href="https://www.upwork.com/freelancers/~01403cd2a54c351132" target="_blank" rel="noopener noreferrer">Upwork Freelancer Profile ↗</a> · <a href="https://www.linkedin.com/in/niranjan-sarraf/" target="_blank" rel="noopener noreferrer">Verified LinkedIn Profile ↗</a></p>
+            <p class="muted">Fluent English · Nepali · Hindi · Bhojpuri · Smooth daily overlap with UK, Europe, UAE, Asia, Australia &amp; US East mornings.</p>
+          </div>
+        </div>
+
+        <div class="timeline reveal">
           <div class="timeline-item">
             <div class="timeline-dot"></div>
             <div class="timeline-date">Jan 2026 – Present · 1 yr</div>
             <h3>Senior IT Support Officer</h3>
             <div class="timeline-org">Narayani Infosys · Full-time</div>
-            <p>Leading complex technical troubleshooting, database support, and multi-city on-site staff training for Cooperative, Accounting, and Loan Documentation software deployments.</p>
+            <p>Leading complex technical troubleshooting, SQL Server &amp; application resolution, and multi-city on-site staff training for Cooperative, Accounting, and Loan Documentation software deployments.</p>
           </div>
           <div class="timeline-item">
             <div class="timeline-dot muted-dot"></div>
@@ -370,43 +530,125 @@
       </div>
     </section>
 
-    <!-- Contact CTA -->
+    <!-- Client FAQ Accordion -->
+    <section id="faq" class="section">
+      <div class="container faq-wrap">
+        <div class="section-head reveal">
+          <div>
+            <span class="section-kicker">COMMON CLIENT QUESTIONS</span>
+            <h2>Frequently Asked Questions</h2>
+          </div>
+        </div>
+
+        <div class="faq-list reveal">
+          <div class="faq-item open">
+            <button type="button" class="faq-q" aria-expanded="true">
+              <span>Can you customize your existing ERP, Cooperative, or Marketplace systems for my country?</span>
+              <span class="faq-plus">+</span>
+            </button>
+            <div class="faq-a">
+              <p>Yes! Whether you operate in USD, GBP, EUR, AED, AUD, KES, NGN, or NPR, I can tailor currency, tax/VAT rules, calendars (Gregorian or local), language, branding, and payment gateways—cutting your launch time by 50%+ compared to building from scratch.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span>How are international payments and project safety handled?</span>
+              <span class="faq-plus">+</span>
+            </button>
+            <div class="faq-a">
+              <p>You can hire me securely through <strong>Upwork / Upwork Direct Contracts (full Escrow protection)</strong>, or directly via milestone-based invoices using <strong>Payoneer</strong> or <strong>International SWIFT Wire</strong> (typically 40% upfront, 40% on staging approval, 20% on production launch).</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span>Will I own 100% of the source code, database, and cloud accounts?</span>
+              <span class="faq-plus">+</span>
+            </button>
+            <div class="faq-a">
+              <p>Absolutely. All Git repositories, databases, mobile signing keys, and cloud deployments (Cloudflare, AWS, VPS, SQL Server) are handed over cleanly under your company's ownership with clear setup documentation.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-q" aria-expanded="false">
+              <span>How fast can you start, and how do we stay updated across timezones?</span>
+              <span class="faq-plus">+</span>
+            </button>
+            <div class="faq-a">
+              <p>I reply to all inquiries within 12 hours and can start new projects within 2–3 business days. You receive regular live staging URLs, short demo videos, and scheduled Zoom/Google Meet check-ins overlapping UK, Europe, UAE, Asia, Australia, and US morning hours.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- High-Conversion Contact Section -->
     <section id="contact" class="section section-contact">
-      <div class="container contact-box">
+      <div class="container contact-box reveal">
         <div class="contact-copy">
-          <span class="section-kicker">LET'S BUILD TOGETHER</span>
-          <h2>Have a Project Idea or Business Workflow to Automate?</h2>
+          <span class="section-kicker">START YOUR PROJECT TODAY</span>
+          <h2>Tell Me What You Need—Get a Clear Plan &amp; Quote Within 12 Hours</h2>
           <p>
-            Send me a quick message with what you want to build (web app, mobile app, e-commerce marketplace, or custom accounting/inventory tool). I reply within 12 hours with a clear plan, timeline, and budget estimate.
+            Whether you need a custom accounting/inventory ERP, a multi-vendor marketplace, a Flutter/Kotlin Android app, or a fast startup MVP, let's map out Milestone 1 together.
           </p>
-          <div class="direct-links">
-            <a href="https://www.linkedin.com/in/niranjan-sarraf/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Message on LinkedIn ↗</a>
-            <a href="https://wa.me/9779824285129?text=Hi%20Niranjan%2C%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer" class="btn btn-secondary">WhatsApp Chat ↗</a>
-            <button type="button" id="copyEmailBtn" class="btn btn-ghost" data-email="niranjansarraf79@gmail.com">Copy Email: niranjansarraf79@gmail.com</button>
+
+          <div class="contact-channels">
+            <a href="https://wa.me/9779824285129?text=Hi%20Niranjan%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer" class="channel-card whatsapp">
+              <span>💬</span>
+              <div><strong>WhatsApp Direct</strong><small>Fastest response · +977-9824285129</small></div>
+            </a>
+            <a href="https://www.upwork.com/freelancers/~01403cd2a54c351132" target="_blank" rel="noopener noreferrer" class="channel-card upwork">
+              <span>🛡️</span>
+              <div><strong>Hire via Upwork Escrow</strong><small>Verified profile · Safe milestone protection</small></div>
+            </a>
+            <a href="https://www.linkedin.com/in/niranjan-sarraf/" target="_blank" rel="noopener noreferrer" class="channel-card linkedin">
+              <span>💼</span>
+              <div><strong>Message on LinkedIn</strong><small>Free Open Profile DMs enabled</small></div>
+            </a>
+          </div>
+
+          <div class="email-copy-bar">
+            <span>Direct Email: <strong>niranjansarraf79@gmail.com</strong></span>
+            <button type="button" id="copyEmailBtn" class="btn btn-sm btn-secondary" data-email="niranjansarraf79@gmail.com">Copy Email</button>
           </div>
         </div>
 
         <form id="inquiryForm" class="contact-form">
-          <h3>Quick Project Brief</h3>
+          <h3>Send Your Project Brief</h3>
           <div class="form-row">
-            <label for="clientName">Your Name</label>
-            <input id="clientName" type="text" placeholder="Alex Morgan" required />
+            <label for="clientName">Your Name / Company</label>
+            <input id="clientName" type="text" placeholder="Alex Morgan — Acme Retail" required />
           </div>
           <div class="form-row">
-            <label for="projectType">What do you need?</label>
+            <label for="projectType">Project Category</label>
             <select id="projectType">
-              <option value="Custom Accounting / Inventory / ERP Software">Custom Accounting / Inventory / ERP</option>
-              <option value="Web App / Multi-Vendor Marketplace">Web App / Multi-Vendor Marketplace</option>
-              <option value="Android / Flutter Mobile App">Android / Flutter Mobile App</option>
-              <option value="IT Consulting / SQL Server / Support">IT Consulting / Technical Support</option>
+              <option value="Custom Accounting / Inventory ERP">Custom Accounting / Inventory ERP</option>
+              <option value="Multi-Vendor Marketplace / Delivery">Multi-Vendor Marketplace / Delivery Platform</option>
+              <option value="Microfinance / Saving Group SaaS">Microfinance / Cooperative / Lending App</option>
+              <option value="Startup MVP / Custom Web or Mobile App">Startup MVP / Flutter / Android App</option>
+              <option value="IT / SQL Server Consulting">IT / SQL Server Consulting &amp; Support</option>
             </select>
           </div>
           <div class="form-row">
-            <label for="projectDetails">Short Project Description</label>
-            <textarea id="projectDetails" rows="3" placeholder="Tell me your goal, timeline, or features..." required></textarea>
+            <label for="projectBudget">Approximate Budget (USD)</label>
+            <select id="projectBudget">
+              <option value="$500 – $1,000">$500 – $1,000 (MVP / Focused Tool)</option>
+              <option value="$1,000 – $2,500" selected>$1,000 – $2,500 (Full Web / Mobile System)</option>
+              <option value="$2,500 – $5,000+">$2,500 – $5,000+ (Multi-Portal ERP / Marketplace)</option>
+              <option value="Hourly / Monthly Retainer ($25/hr)">Hourly / Retainer ($25/hr)</option>
+            </select>
           </div>
-          <button type="submit" class="btn btn-primary full-width">Send Inquiry via Email →</button>
-          <p class="form-note">Opens your email client pre-filled with your brief—or message me directly on LinkedIn / WhatsApp.</p>
+          <div class="form-row">
+            <label for="projectDetails">What problem do you want solved?</label>
+            <textarea id="projectDetails" rows="4" placeholder="Tell me your goals, user roles, or desired launch date..." required></textarea>
+          </div>
+          <div class="form-submit-row">
+            <button type="submit" class="btn btn-primary full-width">Send via Email →</button>
+            <button type="button" id="sendBriefWhatsappBtn" class="btn btn-secondary full-width">Send via WhatsApp ↗</button>
+          </div>
+          <p class="form-note">Zero obligation · Reply guaranteed within 12 hours.</p>
         </form>
       </div>
     </section>
@@ -414,17 +656,57 @@
 
   <footer class="footer">
     <div class="container footer-inner">
-      <p>© 2026 Niranjan Sarraf · Cloud Web, Mobile &amp; ERP Solutions</p>
+      <p>© 2026 Niranjan Sarraf · Cloud Web, Mobile &amp; ERP Solutions · Birgunj, Nepal (Global Remote)</p>
       <div class="footer-links">
+        <a href="https://www.upwork.com/freelancers/~01403cd2a54c351132" target="_blank" rel="noopener noreferrer">Upwork</a>
         <a href="https://www.linkedin.com/in/niranjan-sarraf/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="assets/Niranjan_Sarraf_CV.pdf" target="_blank" rel="noopener noreferrer">Download CV</a>
         <a href="https://madhuram-api.madhuram.workers.dev" target="_blank" rel="noopener noreferrer">MadhuRam ERP</a>
         <a href="https://5millionstores.com" target="_blank" rel="noopener noreferrer">5Million Stores</a>
-        <a href="mailto:niranjansarraf79@gmail.com">Email</a>
+        <a href="mailto:niranjansarraf79@gmail.com">niranjansarraf79@gmail.com</a>
       </div>
     </div>
   </footer>
 
-  <!-- Lightbox Modal -->
+  <!-- Floating Quick-Contact Dock -->
+  <div class="floating-dock" aria-label="Quick contact actions">
+    <a href="https://wa.me/9779824285129?text=Hi%20Niranjan%2C%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer" class="dock-btn whatsapp" title="Chat on WhatsApp">💬 WhatsApp</a>
+    <a href="#estimator" class="dock-btn quote" title="Estimate Project Cost">⚡ Instant Quote</a>
+  </div>
+
+  <!-- Case Study Deep-Dive Modal -->
+  <div id="caseModal" class="modal-backdrop" aria-hidden="true">
+    <div class="case-modal" role="dialog" aria-modal="true" aria-labelledby="caseTitle">
+      <button type="button" id="caseClose" class="modal-close" aria-label="Close case study">×</button>
+      <div class="case-header">
+        <span class="section-kicker" id="caseKicker">CASE STUDY</span>
+        <h3 id="caseTitle">Project Title</h3>
+        <p id="caseSubtitle"></p>
+      </div>
+      <div class="case-gallery">
+        <img id="caseMainImg" src="" alt="Project screen preview" />
+        <div id="caseThumbs" class="case-thumbs"></div>
+      </div>
+      <div class="case-columns">
+        <div>
+          <h4>Business Challenge &amp; Solution</h4>
+          <p id="caseChallenge"></p>
+          <h4>Tech &amp; Cloud Architecture</h4>
+          <div id="caseTags" class="tags"></div>
+        </div>
+        <div>
+          <h4>Key Production Modules</h4>
+          <ul id="caseModules" class="check-list"></ul>
+        </div>
+      </div>
+      <div class="case-footer">
+        <a id="caseLiveLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Open Live App ↗</a>
+        <button type="button" id="caseBuildSimilarBtn" class="btn btn-primary">Build Something Similar For Me →</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Image Zoom Lightbox -->
   <div id="lightbox" class="lightbox" aria-hidden="true">
     <button type="button" id="lightboxClose" class="lightbox-close" aria-label="Close preview">×</button>
     <figure class="lightbox-content">
