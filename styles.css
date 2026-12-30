@@ -765,7 +765,28 @@ h2 {
   padding: 26px;
 }
 .contact-form h3 { font-size: 18px; margin-bottom: 15px; }
+.form-grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
 .form-row { margin-bottom: 13px; }
+.form-status {
+  display: none;
+  margin-bottom: 13px;
+  padding: 12px 14px;
+  border-radius: 11px;
+  font-size: 13px;
+  line-height: 1.45;
+}
+.form-status.show { display: block; }
+.form-status.success {
+  background: rgba(16, 185, 129, 0.14);
+  border: 1px solid rgba(52, 211, 153, 0.45);
+  color: #a7f3d0;
+}
+.form-status.error {
+  background: rgba(245, 158, 11, 0.14);
+  border: 1px solid rgba(251, 191, 36, 0.45);
+  color: #fde68a;
+}
+.form-status a { color: #38bdf8; font-weight: 700; }
 .form-row label { display: block; font-size: 12.5px; font-weight: 600; color: var(--text-body); margin-bottom: 5px; }
 .form-row input, .form-row select, .form-row textarea {
   width: 100%;
@@ -918,7 +939,7 @@ h2 {
   .hero { padding: 36px 0 46px; }
   .section { padding: 56px 0; }
   .hero-kpi-row { grid-template-columns: repeat(2, 1fr); }
-  .process-grid, .form-submit-row { grid-template-columns: 1fr; }
+  .process-grid, .form-submit-row, .form-grid-2 { grid-template-columns: 1fr; }
   .contact-box, .estimator-controls, .estimator-summary, .solution-panel, .case-modal { padding: 22px; }
   .preview-title { display: none; }
   .floating-dock { right: 12px; left: 12px; bottom: 12px; justify-content: center; }

@@ -188,10 +188,10 @@ function recalcEstimate() {
     addonNames.push(a.dataset.name);
   });
 
-  const lowCost = Math.round((baseCost * 0.9) / 50) * 50;
-  const highCost = Math.round((baseCost * 1.35) / 50) * 50;
+  const lowCost = Math.max(150, Math.round((baseCost * 0.85) / 50) * 50);
+  const highCost = Math.max(lowCost + 100, Math.round((baseCost * 1.25) / 50) * 50);
   const lowWeeks = Math.max(1, Math.round(baseWeeks));
-  const highWeeks = Math.max(lowWeeks + 1, Math.ceil(baseWeeks * 1.45));
+  const highWeeks = Math.max(lowWeeks + 1, Math.ceil(baseWeeks * 1.4));
 
   const priceText = `$${lowCost.toLocaleString()} – $${highCost.toLocaleString()}`;
   const timeText = `${lowWeeks} – ${highWeeks} Weeks`;
@@ -450,26 +450,103 @@ if (copyEmailBtn) {
 
 function buildInquiryText() {
   const name = (document.getElementById('clientName')?.value || '').trim() || 'Prospective Client';
+  const email = (document.getElementById('clientEmail')?.value || '').trim();
+  const contact = (document.getElementById('clientContact')?.value || '').trim();
   const type = document.getElementById('projectType')?.value || 'Custom Software';
   const budget = document.getElementById('projectBudget')?.value || 'Flexible';
   const details = (document.getElementById('projectDetails')?.value || '').trim();
-  return { name, type, budget, details };
+  let timezone = 'Unknown';
+  try {
+    timezone = Intl.DateTimeFormat().resolvedOptions().timeZone || 'Unknown';
+  } catch {}
+  return { name, email, contact, type, budget, details, timezone };
 }
 
-document.getElementById('inquiryForm')?.addEventListener('submit', (e) => {
+function escapeHtml(str) {
+  return String(str || '').replace(/[&<>"']/g, (ch) => ({
+    '&': '&amp;',
+    '<': '&lt;',
+    '>': '&gt;',
+    '"': '&quot;',
+    "'": '&#39;',
+  }[ch]));
+}
+
+function showFormStatus(type, htmlMsg) {
+  const box = document.getElementById('formStatus');
+  if (!box) return;
+  box.className = `form-status show ${type}`;
+  box.innerHTML = htmlMsg;
+}
+
+document.getElementById('inquiryForm')?.addEventListener('submit', async (e) => {
   e.preventDefault();
-  const { name, type, budget, details } = buildInquiryText();
-  const subject = encodeURIComponent(`Project Inquiry: ${type} (${budget}) — ${name}`);
-  const body = encodeURIComponent(
-    `Hi Niranjan,\n\nName / Company: ${name}\nProject Type: ${type}\nTarget Budget: ${budget}\n\nProject Details:\n${details}\n\nLooking forward to your plan and timeline.`
-  );
-  window.location.href = `mailto:niranjansarraf79@gmail.com?subject=${subject}&body=${body}`;
+  if (document.getElementById('formHoney')?.value) return;
+
+  const data = buildInquiryText();
+  const submitBtn = document.getElementById('submitBriefBtn');
+  if (submitBtn) {
+    submitBtn.disabled = true;
+    submitBtn.textContent = 'Sending Inquiry...';
+  }
+
+  try {
+    const res = await fetch('https://formsubmit.co/ajax/niranjansarraf79@gmail.com', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        Accept: 'application/json',
+      },
+      body: JSON.stringify({
+        name: data.name,
+        email: data.email,
+        _replyto: data.email,
+        whatsapp_or_linkedin: data.contact || 'Not provided',
+        project_category: data.type,
+        estimated_budget: data.budget,
+        client_timezone: data.timezone,
+        message: data.details,
+        _subject: `New Portfolio Inquiry: ${data.type} (${data.budget}) — ${data.name}`,
+        _template: 'table',
+        _captcha: 'false',
+      }),
+    });
+
+    const json = await res.json().catch(() => ({}));
+    if (res.ok && (json.success === 'true' || json.success === true || !json.error)) {
+      showFormStatus(
+        'success',
+        `<strong>✓ Inquiry sent directly to Niranjan!</strong> Thank you, ${escapeHtml(data.name)}. Expect a reply at <strong>${escapeHtml(data.email)}</strong> within 12 hours—or <a href="https://wa.me/9779824285129" target="_blank" rel="noopener noreferrer">chat immediately on WhatsApp ↗</a>.`
+      );
+      e.target.reset();
+    } else {
+      throw new Error(json.message || 'Submission requires direct email fallback');
+    }
+  } catch {
+    const subject = encodeURIComponent(`Project Inquiry: ${data.type} (${data.budget}) — ${data.name}`);
+    const body = encodeURIComponent(
+      `Hi Niranjan,\n\nName / Company: ${data.name}\nEmail: ${data.email}\nWhatsApp / LinkedIn: ${data.contact || 'N/A'}\nTimezone: ${data.timezone}\nProject Type: ${data.type}\nTarget Budget: ${data.budget}\n\nProject Details:\n${data.details}`
+    );
+    showFormStatus(
+      'error',
+      `Direct web send was blocked by browser privacy settings. Click to send instantly via <a href="mailto:niranjansarraf79@gmail.com?subject=${subject}&body=${body}">Email</a> or click <strong>Send via WhatsApp ↗</strong> below.`
+    );
+  } finally {
+    if (submitBtn) {
+      submitBtn.disabled = false;
+      submitBtn.textContent = 'Send Inquiry Directly →';
+    }
+  }
 });
 
 document.getElementById('sendBriefWhatsappBtn')?.addEventListener('click', () => {
-  const { name, type, budget, details } = buildInquiryText();
+  const { name, email, contact, type, budget, details } = buildInquiryText();
   const msg = encodeURIComponent(
-    `Hi Niranjan! I'm ${name}.\n• Project: ${type}\n• Budget: ${budget}\n• Brief: ${details || 'Would like to discuss my requirements.'}`
+    `Hi Niranjan! I'm ${name}${email ? ` (${email})` : ''}.\n` +
+    `${contact ? `• Contact: ${contact}\n` : ''}` +
+    `• Project: ${type}\n` +
+    `• Budget: ${budget}\n` +
+    `• Brief: ${details || 'Would like to discuss my requirements.'}`
   );
   window.open(`https://wa.me/9779824285129?text=${msg}`, '_blank', 'noopener,noreferrer');
 });

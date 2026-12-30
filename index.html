@@ -397,12 +397,12 @@
             <div class="est-group">
               <label class="est-label">1. What are we building?</label>
               <div class="est-options" id="estTypeGroup">
-                <button type="button" class="est-chip active" data-val="website" data-cost="450" data-weeks="1.5" data-name="Full-Stack Website (Frontend + Backend)">🌐 Full-Stack Website (FE + BE)</button>
-                <button type="button" class="est-chip" data-val="erp" data-cost="900" data-weeks="3" data-name="Custom Accounting / Inventory ERP">📊 Accounting / Inventory ERP</button>
-                <button type="button" class="est-chip" data-val="marketplace" data-cost="1300" data-weeks="4" data-name="E-Commerce Website + Mobile Shopping App">🛒 E-Commerce Web + App</button>
-                <button type="button" class="est-chip" data-val="microfinance" data-cost="1100" data-weeks="3.5" data-name="Microfinance / Saving Group SaaS">🏦 Microfinance / Cooperative App</button>
-                <button type="button" class="est-chip" data-val="mvp" data-cost="600" data-weeks="2" data-name="Custom Startup Web/App MVP">🚀 Startup MVP</button>
-                <button type="button" class="est-chip" data-val="consulting" data-cost="350" data-weeks="1" data-name="SQL Server / IT Consulting & Fixes">🛠️ IT / SQL Consulting</button>
+                <button type="button" class="est-chip active" data-val="website" data-cost="250" data-weeks="1" data-name="Full-Stack Website (Frontend + Backend)">🌐 Full-Stack Website (FE + BE)</button>
+                <button type="button" class="est-chip" data-val="mvp" data-cost="350" data-weeks="1.5" data-name="Custom Startup Web/App MVP">🚀 Startup MVP</button>
+                <button type="button" class="est-chip" data-val="erp" data-cost="550" data-weeks="2.5" data-name="Custom Accounting / Inventory ERP">📊 Accounting / Inventory ERP</button>
+                <button type="button" class="est-chip" data-val="microfinance" data-cost="700" data-weeks="3" data-name="Microfinance / Saving Group SaaS">🏦 Microfinance / Cooperative App</button>
+                <button type="button" class="est-chip" data-val="marketplace" data-cost="850" data-weeks="3.5" data-name="E-Commerce Website + Mobile Shopping App">🛒 E-Commerce Web + App</button>
+                <button type="button" class="est-chip" data-val="consulting" data-cost="150" data-weeks="0.5" data-name="SQL Server / IT Consulting & Fixes">🛠️ IT / SQL Consulting</button>
               </div>
             </div>
 
@@ -410,20 +410,20 @@
               <label class="est-label">2. Target Platform</label>
               <div class="est-options" id="estPlatformGroup">
                 <button type="button" class="est-chip active" data-cost="0" data-weeks="0" data-name="Cloud Web App (Desktop + Mobile Responsive)">🌐 Responsive Web App</button>
-                <button type="button" class="est-chip" data-cost="500" data-weeks="1.5" data-name="Web App + Flutter/Android Mobile App">📱 Web + Android / Flutter App</button>
-                <button type="button" class="est-chip" data-cost="350" data-weeks="1" data-name="Standalone Flutter / Kotlin Mobile App">🤖 Mobile App + Cloud API</button>
+                <button type="button" class="est-chip" data-cost="250" data-weeks="1.2" data-name="Web App + Flutter/Android Mobile App">📱 Web + Android / Flutter App</button>
+                <button type="button" class="est-chip" data-cost="200" data-weeks="1" data-name="Standalone Flutter / Kotlin Mobile App">🤖 Mobile App + Cloud API</button>
               </div>
             </div>
 
             <div class="est-group">
               <label class="est-label">3. Optional Modules (Select any you need)</label>
               <div class="est-options multi" id="estAddonsGroup">
-                <button type="button" class="est-chip addon active" data-cost="200" data-weeks="0.5" data-name="Multi-Role Dashboards & Auth">👥 Role-Based Portals &amp; RBAC</button>
-                <button type="button" class="est-chip addon" data-cost="250" data-weeks="0.5" data-name="Double-Entry Reports & Excel/PDF Export">📈 Financial Reports &amp; Exports</button>
-                <button type="button" class="est-chip addon" data-cost="300" data-weeks="0.8" data-name="Real-Time Chat & Live Maps">📍 Real-Time Chat &amp; Maps</button>
-                <button type="button" class="est-chip addon" data-cost="250" data-weeks="0.5" data-name="AI Assistant / Smart Analytics (Gemini)">✨ AI Analyst / Automation</button>
-                <button type="button" class="est-chip addon" data-cost="200" data-weeks="0.5" data-name="POS / Barcode / Thermal Printing">🧾 POS / Thermal Printing</button>
-                <button type="button" class="est-chip addon active" data-cost="150" data-weeks="0.3" data-name="Cloud Deploy + Auto-Update Pipeline">☁️ Cloud Deploy + Auto-Updates</button>
+                <button type="button" class="est-chip addon active" data-cost="50" data-weeks="0.3" data-name="Multi-Role Dashboards & Auth">👥 Role-Based Portals &amp; RBAC</button>
+                <button type="button" class="est-chip addon" data-cost="100" data-weeks="0.4" data-name="Double-Entry Reports & Excel/PDF Export">📈 Financial Reports &amp; Exports</button>
+                <button type="button" class="est-chip addon" data-cost="150" data-weeks="0.6" data-name="Real-Time Chat & Live Maps">📍 Real-Time Chat &amp; Maps</button>
+                <button type="button" class="est-chip addon" data-cost="120" data-weeks="0.4" data-name="AI Assistant / Smart Analytics (Gemini)">✨ AI Analyst / Automation</button>
+                <button type="button" class="est-chip addon" data-cost="100" data-weeks="0.4" data-name="POS / Barcode / Thermal Printing">🧾 POS / Thermal Printing</button>
+                <button type="button" class="est-chip addon active" data-cost="50" data-weeks="0.2" data-name="Cloud Deploy + Auto-Update Pipeline">☁️ Cloud Deploy + Auto-Updates</button>
               </div>
             </div>
           </div>
@@ -624,14 +624,36 @@
         </div>
 
         <form id="inquiryForm" class="contact-form">
-          <h3>Send Your Project Brief</h3>
-          <div class="form-row">
-            <label for="clientName">Your Name / Company</label>
-            <input id="clientName" type="text" placeholder="Alex Morgan — Acme Retail" required />
+          <h3>Send Your Project Brief Directly</h3>
+          <input type="text" name="_honey" id="formHoney" style="display:none" tabindex="-1" autocomplete="off" />
+          <div class="form-grid-2">
+            <div class="form-row">
+              <label for="clientName">Your Name / Company *</label>
+              <input id="clientName" name="name" type="text" placeholder="Alex Morgan — Acme Retail" required />
+            </div>
+            <div class="form-row">
+              <label for="clientEmail">Your Email Address *</label>
+              <input id="clientEmail" name="email" type="email" placeholder="alex@company.com" required />
+            </div>
+          </div>
+          <div class="form-grid-2">
+            <div class="form-row">
+              <label for="clientContact">WhatsApp / Phone / LinkedIn (Optional)</label>
+              <input id="clientContact" name="contact" type="text" placeholder="+1 555... or linkedin.com/in/..." />
+            </div>
+            <div class="form-row">
+              <label for="projectBudget">Approximate Budget (USD)</label>
+              <select id="projectBudget" name="budget">
+                <option value="$200 – $500" selected>$200 – $500 (Website / Focused Tool)</option>
+                <option value="$500 – $1,200">$500 – $1,200 (Accounting ERP / MVP)</option>
+                <option value="$1,200 – $2,500+">$1,200 – $2,500+ (E-Commerce Web + App)</option>
+                <option value="Hourly / Monthly Retainer ($15/hr)">Hourly / Retainer ($15/hr)</option>
+              </select>
+            </div>
           </div>
           <div class="form-row">
             <label for="projectType">Project Category</label>
-            <select id="projectType">
+            <select id="projectType" name="project_type">
               <option value="Full-Stack Website (Frontend + Backend)">Full-Stack Business / Custom Website (Frontend + Backend)</option>
               <option value="E-Commerce Website + Mobile Shopping App">E-Commerce Website + Mobile Shopping App</option>
               <option value="Custom Accounting / Inventory ERP">Custom Accounting / Inventory ERP</option>
@@ -641,23 +663,17 @@
             </select>
           </div>
           <div class="form-row">
-            <label for="projectBudget">Approximate Budget (USD)</label>
-            <select id="projectBudget">
-              <option value="$500 – $1,000">$500 – $1,000 (MVP / Focused Tool)</option>
-              <option value="$1,000 – $2,500" selected>$1,000 – $2,500 (Full Web / Mobile System)</option>
-              <option value="$2,500 – $5,000+">$2,500 – $5,000+ (Multi-Portal ERP / Marketplace)</option>
-              <option value="Hourly / Monthly Retainer ($25/hr)">Hourly / Retainer ($25/hr)</option>
-            </select>
+            <label for="projectDetails">What do you want to build? *</label>
+            <textarea id="projectDetails" name="message" rows="4" placeholder="Tell me your goals, features, or desired launch date..." required></textarea>
           </div>
-          <div class="form-row">
-            <label for="projectDetails">What problem do you want solved?</label>
-            <textarea id="projectDetails" rows="4" placeholder="Tell me your goals, user roles, or desired launch date..." required></textarea>
-          </div>
+
+          <div id="formStatus" class="form-status" role="status" aria-live="polite"></div>
+
           <div class="form-submit-row">
-            <button type="submit" class="btn btn-primary full-width">Send via Email →</button>
+            <button type="submit" id="submitBriefBtn" class="btn btn-primary full-width">Send Inquiry Directly →</button>
             <button type="button" id="sendBriefWhatsappBtn" class="btn btn-secondary full-width">Send via WhatsApp ↗</button>
           </div>
-          <p class="form-note">Zero obligation · Reply guaranteed within 12 hours.</p>
+          <p class="form-note">Delivers straight to Niranjan's inbox (no email app needed) · Reply within 12 hours.</p>
         </form>
       </div>
     </section>
