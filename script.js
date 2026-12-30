@@ -53,6 +53,21 @@ document.querySelectorAll('.mini-tab').forEach((btn) => {
 
 // 4. Problem -> Solution Interactive Matcher
 const SOLUTIONS = {
+  website: {
+    badge: 'PROVEN PROOF: FULL-STACK WEBSITES + LIVE CLOUD APPS',
+    timeline: 'Typical Delivery: 1 – 3 Weeks',
+    title: 'Complete Custom Websites Built End-to-End—Both Frontend UI & Scalable Backend',
+    desc: 'Not just static templates—I engineer complete, production-ready websites with modern responsive frontends (React, TypeScript, Tailwind) backed by secure custom APIs, SQL/cloud databases, authentication, and full admin dashboards.',
+    deliverables: [
+      'Custom responsive Frontend UI designed for desktop & mobile conversion',
+      'Full Backend architecture (Node.js / Express / NestJS / SQL Server / Cloudflare)',
+      'Role-based Admin Dashboard, user auth, forms, payments & email alerts',
+      'Live cloud hosting, SSL security, automated backups & 100% code ownership',
+    ],
+    img: 'assets/5millionstores-showcase.png',
+    caption: '5Million Stores — Live Full-Stack E-Commerce Website + Mobile App',
+    preset: 'website',
+  },
   erp: {
     badge: 'PROVEN PROOF: ACCOUNTINGSOFT + BYAPARKHATA',
     timeline: 'Typical Delivery: 2 – 4 Weeks',
@@ -69,18 +84,18 @@ const SOLUTIONS = {
     preset: 'erp',
   },
   marketplace: {
-    badge: 'PROVEN PROOF: 5MILLION STORES (LIVE WEB + FLUTTER)',
+    badge: 'PROVEN PROOF: 5MILLION STORES (LIVE E-COMMERCE WEBSITE + APP)',
     timeline: 'Typical Delivery: 3 – 5 Weeks',
-    title: 'Launch Your Own Multi-Vendor Marketplace & Delivery Platform Without 30% Commissions',
-    desc: 'Already built and launched in production with 4 separate portals (Customer, Seller, Delivery Rider & Super Admin) plus a release-signed Flutter Android app and live Socket.IO communication.',
+    title: 'Launch Your Own E-Commerce Website + Companion Mobile Shopping App Without 30% Commissions',
+    desc: 'Already built and launched in production at 5millionstores.com—working seamlessly as both a full-stack e-commerce website (Frontend + Backend) and a companion Flutter mobile app with 4 role portals (Customer, Seller, Delivery Rider & Super Admin).',
     deliverables: [
-      'Customer Storefront, Group Cart & real-time order tracking',
-      'Seller / Merchant portal with catalog, KYC & live buyer chat',
-      'Delivery Rider dispatch dashboard with Leaflet route maps',
-      'Super Admin console, analytics & Flutter Android app with OTA updates',
+      'Live full-stack e-commerce website (product catalog, cart, checkout & Group Cart)',
+      'Companion Flutter mobile shopping app synced in real time with the web store',
+      'Seller/Merchant portal, KYC verification, live Socket.IO chat & Leaflet delivery maps',
+      'Super Admin analytics console, automated SQL backups & OTA mobile updates',
     ],
     img: 'assets/5millionstores-showcase.png',
-    caption: '5Million Stores — Multi-Vendor E-Commerce & Flutter Delivery Platform',
+    caption: '5Million Stores — Live E-Commerce Website + Mobile Shopping App',
     preset: 'marketplace',
   },
   microfinance: {
@@ -286,22 +301,22 @@ const CASE_STUDIES = {
     preset: 'microfinance',
   },
   fiveMillion: {
-    kicker: 'CASE STUDY · LIVE MULTI-VENDOR E-COMMERCE',
-    title: '5Million Stores — Multi-Vendor Marketplace & Delivery Platform',
-    subtitle: '4 Role-Based Web Portals + Release-Signed Flutter Android App',
-    images: [{ label: 'Marketplace Architecture', src: 'assets/5millionstores-showcase.png' }],
+    kicker: 'CASE STUDY · LIVE E-COMMERCE WEBSITE + MOBILE SHOPPING APP',
+    title: '5Million Stores — Full-Stack E-Commerce Website & Mobile Shopping App',
+    subtitle: 'Live Online Shopping Website (Frontend + Backend) Paired With a Companion Flutter Android App',
+    images: [{ label: 'E-Commerce Website & Mobile Architecture', src: 'assets/5millionstores-showcase.png' }],
     challenge:
-      'Local merchants and restaurants lose 25–30% margins to third-party aggregator apps. 5Million Stores delivers an owned, multi-vendor commerce ecosystem connecting Customers, Merchants, Delivery Riders, and Super Admins in real time with resilient mobile networking.',
-    tags: ['React 19', 'TypeScript', 'Node.js & Express', 'Flutter', 'SQL Server', 'Socket.IO', 'Leaflet Maps', 'Cloudflare Tunnel'],
+      'Local merchants and shops lose 25–30% margins to third-party aggregator apps. 5Million Stores delivers an owned, full-stack e-commerce ecosystem—running as both a live multi-vendor shopping website (5millionstores.com) and a synced Flutter mobile shopping app connecting Buyers, Sellers, Delivery Riders, and Super Admins in real time.',
+    tags: ['React 19', 'TypeScript', 'Node.js & Express', 'Flutter Mobile App', 'SQL Server', 'Socket.IO', 'Leaflet Maps', 'Cloudflare Tunnel'],
     modules: [
-      'Customer Storefront with multi-shop browsing, Group Cart & order tracking',
-      'Seller / Merchant portal with catalog, menus, KYC verification & live chat',
-      'Delivery Rider dispatch portal with Leaflet interactive delivery route maps',
-      'Super Admin dashboard with KYC approval, analytics & automated SQL backups',
-      'Release-signed Flutter Android app with 3-engine HTTP/2 failover & OTA update alerts',
+      'Full-stack e-commerce website (Frontend + Backend) with multi-shop catalog, cart & Group Cart',
+      'Companion Flutter mobile shopping app letting customers browse, chat & order seamlessly on mobile',
+      'Seller / Merchant dashboard with inventory/menu management, KYC verification & live Socket.IO chat',
+      'Delivery Rider portal with Leaflet interactive delivery route maps & order lifecycle updates',
+      'Super Admin analytics console, automated SQL Server backups, HTTP/2 mobile failover & OTA updates',
     ],
     liveUrl: 'https://5millionstores.com',
-    liveLabel: 'Visit 5millionstores.com ↗',
+    liveLabel: 'Visit Live Website (5millionstores.com) ↗',
     preset: 'marketplace',
   },
   accounting: {
